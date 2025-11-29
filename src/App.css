@@ -1,0 +1,126 @@
+/* ---------- GLOBAL ---------- */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #fff3e6;
+}
+
+/* ---------- LAYOUT ---------- */
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* ---------- SIDEBAR ---------- */
+.sidebar {
+  width: 250px;
+  background: linear-gradient(180deg, #ff4500, #ff7b00);
+  color: white;
+  padding: 20px;
+  box-shadow: 4px 0px 10px rgba(0, 0, 0, 0.25);
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.menu p {
+  padding: 12px;
+  margin: 8px 0;
+  cursor: pointer;
+  font-size: 18px;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.menu p:hover,
+.menu p.active {
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+/* ---------- CONTENT AREA ---------- */
+.content {
+  flex: 1;
+  padding: 30px;
+}
+
+.heading {
+  font-size: 32px;
+  font-weight: bold;
+  color: #ff4500;
+  margin-bottom: 20px;
+}
+
+/* ---------- GAUGE SECTION ---------- */
+.gauge-row {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+  gap: 20px;
+}
+
+.gauge-box {
+  width: 30%;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 2px 10px rgba(255, 100, 0, 0.25);
+  text-align: center;
+}
+
+.gauge-box h3 {
+  color: #ff4500;
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+/* ---------- POPUP ALERT ---------- */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-content {
+  background: white;
+  padding: 30px;
+  width: 350px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0px 2px 15px rgba(255, 50, 0, 0.4);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.popup-content h2 {
+  color: #ff0000;
+  margin-bottom: 20px;
+}
+
+.close-btn {
+  background: #ff4500;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  margin-top: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.close-btn:hover {
+  background: #e63d00;
+}
+
+/* ---------- ANIMATION ---------- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
